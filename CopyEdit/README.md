@@ -1,0 +1,1 @@
+Placeholder for copy and content drafts. You can store marketing copy edits or alternative text versions here.
