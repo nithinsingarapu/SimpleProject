@@ -1,0 +1,1 @@
+This folder can contain any global CSS assets if needed (e.g., resets, fonts). The app currently places primary CSS inside `src/` per-component styles as requested.
